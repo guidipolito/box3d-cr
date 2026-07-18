@@ -1,6 +1,6 @@
 # box3d-cr
 
-TODO: Write a description here
+WIP
 
 ## Installation
 
@@ -9,7 +9,7 @@ TODO: Write a description here
    ```yaml
    dependencies:
      box3d-cr:
-       github: your-github-user/box3d-cr
+       github: guidipolito/box3d-cr
    ```
 
 2. Run `shards install`
@@ -17,7 +17,6 @@ TODO: Write a description here
 ## Usage
 
 ```crystal
-require "box3d-cr"
 ```
 
 TODO: Write usage instructions here
